@@ -3,7 +3,8 @@
 
 ## Estrutura do corpo do site 
 
-### Tag : html 
+### Tag : !DOCTYPE html
+
 ```html
 
 <!DOCTYPE html>
@@ -11,4 +12,13 @@
 ```
 <p> !DOCTYPE é uma instrução para o navegador da web que diz em qual versão do HTML a página é escrita.<p/>
 
-<p> 
+### Tag : html lang="en"
+
+```html
+
+<html lang="en">
+
+```
+
+<p>  é a forma padrão de identificar informações sobre o idioma em XML <p/>
+
