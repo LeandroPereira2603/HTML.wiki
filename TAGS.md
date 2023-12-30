@@ -3,7 +3,7 @@
 
 ## Estrutura do corpo do site 
 
-### ag : html 
+### Tag : html 
 ```html
 
 <!DOCTYPE html>
