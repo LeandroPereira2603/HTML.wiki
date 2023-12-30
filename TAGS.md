@@ -54,6 +54,7 @@
 
 ```
 
+### Tag : Body
 ```html
 <body> </body>
 
