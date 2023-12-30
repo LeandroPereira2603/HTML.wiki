@@ -8,7 +8,6 @@
 ```html
 
 <!DOCTYPE html>
-
 </html>
 
 ```
