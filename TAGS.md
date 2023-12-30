@@ -60,7 +60,7 @@
 
 ```
 <p> o body e o corpo do site , que é a  maior parte do conteudo ; </p>
-<p> Formatação original padrão </p>
+<p> Formatação original padrão css </p>
 
 ```css
 
