@@ -8,7 +8,7 @@
 ```html
 
 <!DOCTYPE html>
-</html>
+
 
 ```
 <p> !DOCTYPE é uma instrução para o navegador da web que diz em qual versão do HTML a página é escrita.<p/>
