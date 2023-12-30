@@ -23,7 +23,7 @@
 
 <p>  é a forma padrão de identificar informações sobre o idioma em XML <p/>
 
-### Tag : html lang="en"
+### Tag : head
 
 ```html
 
