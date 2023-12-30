@@ -54,3 +54,24 @@
 
 ```
 
+```html
+<body> </body>
+
+```
+<p> Formatação original padrão </p>
+
+```css
+
+body {
+    display: block;
+    margin: 8px;
+    margin-top: ;
+    margin-right: ;
+    margin-bottom: ;
+    margin-left: ;
+}
+
+```
+
+
+
