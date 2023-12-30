@@ -27,9 +27,7 @@
 
 ```html
 
-<head>
-
-<head/>
+<head> <head/>
 
 ```
 
