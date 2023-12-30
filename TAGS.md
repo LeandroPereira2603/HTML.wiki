@@ -35,3 +35,15 @@
 
 <p>  Onde providencia informações gerais sobre o documento, para incluir  títulos  e links para scripts e folhas de estilos (css)  </p> 
 
+### Tag : meta charset="UTF-8"
+
+
+```html
+
+    <meta charset="UTF-8">
+
+
+```
+
+<p>  é uma tag HTML que define o conjunto de caracteres a ser utilizado na exibição do conteúdo de um site, e é capaz de codificar a maioria dos caracteres especiais utilizados em diferentes idiomas </p>
+
