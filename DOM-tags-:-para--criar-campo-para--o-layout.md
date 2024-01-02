@@ -19,8 +19,7 @@
  <table>
      
     <!-- Espaço : tabela -- >
-    
-    
+      
  </table>
 
 ```
@@ -29,11 +28,9 @@
 
 ```Html
 
-<section>
-  
+<section> 
 
    <!-- Espaço : seção -- >
-
 
 </section>
 
